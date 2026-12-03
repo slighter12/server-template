@@ -78,6 +78,10 @@ jobs:
       - name: Run integration tests
         run: make test-integration
 
+      - name: Dump compose logs on failure
+        if: failure()
+        run: docker compose logs --no-color
+
       - name: Stop services
         if: always()
         run: docker compose down -v
