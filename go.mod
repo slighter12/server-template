@@ -19,7 +19,7 @@ require (
 	github.com/slighter12/go-lib/database/mysql v1.2.0
 	github.com/slighter12/go-lib/database/postgres v1.2.0
 	github.com/slighter12/go-lib/database/redis/cluster v1.2.0
-	github.com/spf13/pflag v1.0.10
+	github.com/spf13/pflag v1.1.0
 	github.com/spf13/viper v1.21.0
 	github.com/stretchr/testify v1.12.1
 	go.mongodb.org/mongo-driver/v2 v2.9.3
