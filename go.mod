@@ -13,7 +13,7 @@ require (
 	github.com/labstack/echo/v5 v5.4.7
 	github.com/pressly/goose/v3 v3.30.2
 	github.com/quic-go/quic-go v0.66.0
-	github.com/redis/go-redis/v9 v9.23.0
+	github.com/redis/go-redis/v9 v9.24.1
 	github.com/slighter12/gem v0.0.0-20250328094759-833c3290c2d5
 	github.com/slighter12/go-lib/database/mongo v1.2.0
 	github.com/slighter12/go-lib/database/mysql v1.2.0
@@ -57,7 +57,6 @@ require (
 	github.com/ClickHouse/clickhouse-go/v2 v2.51.0 // indirect
 	github.com/andybalholm/brotli v1.3.0 // indirect
 	github.com/antlr4-go/antlr/v4 v4.13.1 // indirect
-	github.com/cenkalti/backoff/v5 v5.0.3 // indirect
 	github.com/cenkalti/backoff/v7 v7.0.3 // indirect
 	github.com/cespare/xxhash/v2 v2.3.0 // indirect
 	github.com/coder/websocket v1.8.15 // indirect
